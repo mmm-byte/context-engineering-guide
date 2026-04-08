@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="write" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8B5CF6" />
+      <stop offset="100%" style="stop-color:#A78BFA" />
+    </linearGradient>
+    <linearGradient id="select" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3B82F6" />
+      <stop offset="100%" style="stop-color:#60A5FA" />
+    </linearGradient>
+    <linearGradient id="compress" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#10B981" />
+      <stop offset="100%" style="stop-color:#34D399" />
+    </linearGradient>
+    <linearGradient id="isolate" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F59E0B" />
+      <stop offset="100%" style="stop-color:#FBBF24" />
+    </linearGradient>
+    <linearGradient id="prod" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#EF4444" />
+      <stop offset="100%" style="stop-color:#F87171" />
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="520" rx="16" fill="url(#bg)"/>
+
+  <!-- Title -->
+  <text x="450" y="45" text-anchor="middle" fill="#F8FAFC" font-size="22" font-weight="bold">Context Engineering Learning Path</text>
+  <text x="450" y="70" text-anchor="middle" fill="#94A3B8" font-size="13">Master the #1 skill for building production AI applications</text>
+
+  <!-- Foundations Row -->
+  <rect x="40" y="95" width="820" height="55" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="60" y="128" fill="#CBD5E1" font-size="13" font-weight="bold">FOUNDATIONS</text>
+  <rect x="200" y="105" width="130" height="35" rx="6" fill="#334155"/>
+  <text x="265" y="127" text-anchor="middle" fill="#E2E8F0" font-size="12">How LLMs Work</text>
+  <rect x="345" y="105" width="130" height="35" rx="6" fill="#334155"/>
+  <text x="410" y="127" text-anchor="middle" fill="#E2E8F0" font-size="12">Token Economics</text>
+  <rect x="490" y="105" width="155" height="35" rx="6" fill="#334155"/>
+  <text x="567" y="127" text-anchor="middle" fill="#E2E8F0" font-size="12">Context Windows</text>
+  <rect x="660" y="105" width="180" height="35" rx="6" fill="#334155"/>
+  <text x="750" y="127" text-anchor="middle" fill="#E2E8F0" font-size="12">Lost in the Middle</text>
+
+  <!-- Arrow -->
+  <path d="M450 150 L450 170" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+    <path d="M0,0 L8,4 L0,8 Z" fill="#475569"/>
+  </marker>
+
+  <!-- The 4 Pillars -->
+  <!-- Write -->
+  <rect x="40" y="175" width="195" height="130" rx="10" fill="none" stroke="url(#write)" stroke-width="2"/>
+  <rect x="40" y="175" width="195" height="30" rx="10" fill="url(#write)"/>
+  <rect x="40" y="195" width="195" height="10" fill="url(#write)"/>
+  <text x="137" y="196" text-anchor="middle" fill="white" font-size="13" font-weight="bold">WRITE</text>
+  <text x="55" y="228" fill="#A78BFA" font-size="11">System Prompts</text>
+  <text x="55" y="248" fill="#A78BFA" font-size="11">Dynamic Injection</text>
+  <text x="55" y="268" fill="#A78BFA" font-size="11">Few-Shot Selection</text>
+  <text x="55" y="288" fill="#A78BFA" font-size="11">Structured Output</text>
+
+  <!-- Select -->
+  <rect x="250" y="175" width="195" height="130" rx="10" fill="none" stroke="url(#select)" stroke-width="2"/>
+  <rect x="250" y="175" width="195" height="30" rx="10" fill="url(#select)"/>
+  <rect x="250" y="195" width="195" height="10" fill="url(#select)"/>
+  <text x="347" y="196" text-anchor="middle" fill="white" font-size="13" font-weight="bold">SELECT (RAG)</text>
+  <text x="265" y="228" fill="#60A5FA" font-size="11">Embeddings</text>
+  <text x="265" y="248" fill="#60A5FA" font-size="11">Vector Databases</text>
+  <text x="265" y="268" fill="#60A5FA" font-size="11">Hybrid Search</text>
+  <text x="265" y="288" fill="#60A5FA" font-size="11">Reranking</text>
+
+  <!-- Compress -->
+  <rect x="460" y="175" width="195" height="130" rx="10" fill="none" stroke="url(#compress)" stroke-width="2"/>
+  <rect x="460" y="175" width="195" height="30" rx="10" fill="url(#compress)"/>
+  <rect x="460" y="195" width="195" height="10" fill="url(#compress)"/>
+  <text x="557" y="196" text-anchor="middle" fill="white" font-size="13" font-weight="bold">COMPRESS</text>
+  <text x="475" y="228" fill="#34D399" font-size="11">Summarization</text>
+  <text x="475" y="248" fill="#34D399" font-size="11">Sliding Window</text>
+  <text x="475" y="268" fill="#34D399" font-size="11">Token Budgeting</text>
+  <text x="475" y="288" fill="#34D399" font-size="11">Map-Reduce</text>
+
+  <!-- Isolate -->
+  <rect x="670" y="175" width="195" height="130" rx="10" fill="none" stroke="url(#isolate)" stroke-width="2"/>
+  <rect x="670" y="175" width="195" height="30" rx="10" fill="url(#isolate)"/>
+  <rect x="670" y="195" width="195" height="10" fill="url(#isolate)"/>
+  <text x="767" y="196" text-anchor="middle" fill="white" font-size="13" font-weight="bold">ISOLATE</text>
+  <text x="685" y="228" fill="#FBBF24" font-size="11">Multi-Agent</text>
+  <text x="685" y="248" fill="#FBBF24" font-size="11">Permission Boundaries</text>
+  <text x="685" y="268" fill="#FBBF24" font-size="11">Context Sandboxing</text>
+  <text x="685" y="288" fill="#FBBF24" font-size="11">Fan-Out / Fan-In</text>
+
+  <!-- Arrow -->
+  <path d="M450 305 L450 330" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Applied Row -->
+  <rect x="40" y="335" width="400" height="55" rx="10" fill="none" stroke="#6366F1" stroke-width="1.5"/>
+  <text x="60" y="367" fill="#818CF8" font-size="13" font-weight="bold">AI AGENTS</text>
+  <text x="175" y="367" fill="#94A3B8" font-size="11">ReAct Loop  |  Memory Systems  |  Tool Use  |  Multi-Agent</text>
+
+  <rect x="460" y="335" width="400" height="55" rx="10" fill="none" stroke="#6366F1" stroke-width="1.5"/>
+  <text x="480" y="367" fill="#818CF8" font-size="13" font-weight="bold">MCP</text>
+  <text x="545" y="367" fill="#94A3B8" font-size="11">Tools  |  Resources  |  Prompts  |  Context Routing</text>
+
+  <!-- Arrow -->
+  <path d="M450 390 L450 415" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Production Row -->
+  <rect x="40" y="420" width="820" height="55" rx="10" fill="none" stroke="url(#prod)" stroke-width="2"/>
+  <rect x="40" y="420" width="820" height="30" rx="10" fill="url(#prod)"/>
+  <rect x="40" y="440" width="820" height="10" fill="url(#prod)"/>
+  <text x="450" y="441" text-anchor="middle" fill="white" font-size="13" font-weight="bold">PRODUCTION</text>
+  <text x="120" y="463" fill="#FCA5A5" font-size="11">Caching</text>
+  <text x="260" y="463" fill="#FCA5A5" font-size="11">Cost Optimization</text>
+  <text x="430" y="463" fill="#FCA5A5" font-size="11">Evaluation</text>
+  <text x="580" y="463" fill="#FCA5A5" font-size="11">Monitoring</text>
+  <text x="740" y="463" fill="#FCA5A5" font-size="11">Reliability</text>
+
+  <!-- Footer -->
+  <text x="450" y="505" text-anchor="middle" fill="#475569" font-size="11">github.com/mmm-byte/context-engineering-guide</text>
+</svg>
